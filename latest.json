@@ -8,6 +8,11 @@
       "version": "1.0.0",
       "url": "https://github.com/gch820322-del/my-app-update-releases/releases/download/v1.0.0/sample-plugin.zip",
       "sha256": "d0519419db9b20f61431c8df871c9698fb816fdd13ed76482152be170b0c32ad"
+    },
+    "吉他指法": {
+      "version": "1.0.0",
+      "url": "https://github.com/gch820322-del/my-app-update-releases/releases/download/v1.0.0/guitar-fretboard.zip",
+      "sha256": "83787598c3f55c9d5a8b9f5edd812cded9ad9ffcf64152c786c70a3b389a4d97"
     }
   }
 }
