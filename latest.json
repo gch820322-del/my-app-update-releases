@@ -1,7 +1,7 @@
 {
   "app": {
-    "version": "1.0.5",
-    "releaseUrl": "https://github.com/gch820322-del/my-app-update-releases/releases/tag/v1.0.5"
+    "version": "1.0.6",
+    "releaseUrl": "https://github.com/gch820322-del/my-app-update-releases/releases/tag/v1.0.6"
   },
   "plugins": {
     "示例插件": {
