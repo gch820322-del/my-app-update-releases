@@ -1,7 +1,7 @@
 {
   "app": {
-    "version": "1.0.6",
-    "releaseUrl": "https://github.com/gch820322-del/my-app-update-releases/releases/tag/v1.0.6"
+    "version": "1.0.7",
+    "releaseUrl": "https://github.com/gch820322-del/my-app-update-releases/releases/tag/v1.0.7"
   },
   "plugins": {
     "示例插件": {
@@ -10,9 +10,9 @@
       "sha256": "d0519419db9b20f61431c8df871c9698fb816fdd13ed76482152be170b0c32ad"
     },
     "吉他指法": {
-      "version": "1.3.0",
+      "version": "1.3.1",
       "url": "https://github.com/gch820322-del/my-app-update-releases/releases/download/v1.0.0/guitar-fretboard.zip",
-      "sha256": "826aae83e796a4e3154960199711a3ab0bfc51aa02b501363b1a00592d966cd4"
+      "sha256": "88b2602d60cdc4143533b835bc5489df901390a0a9dbcb3db136cbf7f9dfe9c0"
     }
   }
 }
