@@ -6,7 +6,7 @@
   "plugins": {
     "示例插件": {
       "version": "1.0.0",
-      "url": "https://github.com/gch820322-del/my-app-update-releases/releases/download/v1.0.0/%E7%A4%BA%E4%BE%8B%E6%8F%92%E4%BB%B6.zip",
+      "url": "https://github.com/gch820322-del/my-app-update-releases/releases/download/v1.0.0/default.zip",
       "sha256": "d0519419db9b20f61431c8df871c9698fb816fdd13ed76482152be170b0c32ad"
     }
   }
