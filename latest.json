@@ -13,6 +13,11 @@
       "version": "1.3.2",
       "url": "https://cdn.jsdelivr.net/gh/gch820322-del/my-app-update-releases@3b72d5901e6c32c27a55e054b68e5bc2d502c8ca/plugins/guitar-fretboard-1.3.2.zip",
       "sha256": "983510d6f570eb51d99ced1a7eab57526b0c785d120fc78e6ae497f835cd47d7"
+    },
+    "和弦听音测验": {
+      "version": "4.0.0",
+      "url": "https://cdn.jsdelivr.net/gh/gch820322-del/my-app-update-releases@76257aebba4021e734ff1138154328c0d16edd0a/plugins/ear-training-4.0.0.zip",
+      "sha256": "16f46ff1197bf8c48bcb833f153a858c16def69dc67bea2b0984942564cce4e4"
     }
   }
 }
