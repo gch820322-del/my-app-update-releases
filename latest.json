@@ -15,9 +15,9 @@
       "sha256": "983510d6f570eb51d99ced1a7eab57526b0c785d120fc78e6ae497f835cd47d7"
     },
     "和弦听音测验": {
-      "version": "4.0.1",
-      "url": "https://cdn.jsdelivr.net/gh/gch820322-del/my-app-update-releases@5244b7984737820bd6b84fdf157bece0b07306b4/plugins/ear-training-4.0.1.zip",
-      "sha256": "ec7c4a98eba2a63daf7cd6084dc71e4bef5501cf719eafd18df992640c0d52a2"
+      "version": "4.0.2",
+      "url": "https://cdn.jsdelivr.net/gh/gch820322-del/my-app-update-releases@6e57e48ec09a7d264da3fd6c120d517556573247/plugins/ear-training-4.0.2.zip",
+      "sha256": "9a187376f997de64cff41dc72519e343a922b997a029240b413ba487fe2726e5"
     }
   }
 }
